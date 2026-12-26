@@ -83,3 +83,7 @@ npx skills update gongnidi -g
 呢個 skill 淨係處理口語，唔處理書面語（的、是、沒有）。
 
 完整規則喺 [SKILL.md](SKILL.md)。
+
+## 授權
+
+[MIT](LICENSE)
