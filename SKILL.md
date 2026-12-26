@@ -1,6 +1,6 @@
 ---
 name: gongnidi
-description: 港呢啲（講呢啲）——將 AI 寫嘅廣東話改到似香港人平時講嘢，或者用自然廣東話寫新內容，唔改原意。適用於故事旁白、角色對白、廣東話介面文字同 AI prompt。當用戶話廣東話唔自然、太 AI、太書面、似翻譯，要潤飾口語或者對白，或者講 "humanize Cantonese"、"natural Hong Kong Cantonese"、"gongnidi"、「港呢啲」、「講呢啲」時使用。呢個 skill 唔處理香港書面語（的、是、沒有），嗰啲用 hk-written-chinese。
+description: 港呢啲（講呢啲）——將 AI 寫嘅廣東話改到似香港人平時講嘢，或者用自然廣東話寫新內容，唔改原意。適用於故事旁白、角色對白、廣東話介面文字同 AI prompt。當用戶話廣東話唔自然、太 AI、太書面、似翻譯，要潤飾口語或者對白，或者講 "humanize Cantonese"、"natural Hong Kong Cantonese"、"gongnidi"、「港呢啲」、「講呢啲」時使用。呢個 skill 唔處理香港書面語（的、是、沒有），嗰啲用 humanizer-zh-hk。
 ---
 
 # 港呢啲
@@ -31,7 +31,7 @@ description: 港呢啲（講呢啲）——將 AI 寫嘅廣東話改到似香港
 | 介面文字 | 輕口語，短，清楚。按鈕唔使似講嘢 |
 | AI prompt | 指令、限制、次序、變數同輸出格式唔郁，淨係改睇唔明嘅句子 |
 
-成段係書面語，就原文照錄，講明呢段應該用 `hk-written-chinese`；用戶叫你轉口語先轉。
+成段係書面語，就原文照錄，講明呢段應該用 `humanizer-zh-hk`；用戶叫你轉口語先轉。
 
 ## 睇咩
 

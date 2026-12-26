@@ -80,7 +80,7 @@ npx skills update gongnidi -g
 | Oh My Pi、Pi | `/skill:gongnidi` |
 | 其他 | 喺 prompt 講「用 gongnidi」 |
 
-呢個 skill 淨係處理口語，唔處理書面語（的、是、沒有）。
+呢個 skill 淨係處理口語。想改香港書面語（的、是、沒有），就用 [humanizer-zh-hk](https://github.com/kenhuiskh/humanizer-zh-hk)。
 
 完整規則喺 [SKILL.md](SKILL.md)。
 
